@@ -1,0 +1,13 @@
+[package]
+name = "cmake-preset"
+version = "0.1.0"
+edition = "2024"
+authors = ["mengyou1024 <mengyou1024@126.com>"]
+description = "A Rust library for building C++ code in Rust projects using CMake Presets, providing type-safe builder patterns and automatic Cargo integration."
+license = "MIT"
+repository = "https://github.com/mengyou1024/cmake-preset.git"
+keywords = ["cmake", "preset"]
+
+[lib]
+name = "cmake_preset"
+path = "src/lib.rs"

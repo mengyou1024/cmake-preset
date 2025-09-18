@@ -1,0 +1,11 @@
+[package]
+name = "example"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+cmake-preset ={ path = "../" }
+
+[build-dependencies]
+cmake-preset = { path = "../" }
